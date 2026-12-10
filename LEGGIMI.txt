@@ -1,0 +1,31 @@
+IL NOSTRO FIENO — sito modificabile
+
+STRUTTURA
+- index.html: contenuti e struttura delle sezioni.
+- style.css: colori, dimensioni, layout e animazioni.
+- script.js: menu mobile, comparsa allo scroll e piccole interazioni.
+
+COME MODIFICARLO
+1. Estrai la cartella dallo ZIP.
+2. Apri la cartella con Visual Studio Code (File > Apri cartella).
+3. Modifica i file e salva.
+4. Apri index.html nel browser per vedere il risultato.
+   Consigliato: estensione Live Server di Visual Studio Code per aggiornare
+   automaticamente la pagina mentre lavori.
+
+ANIMAZIONI
+- Entrata iniziale delicata dei contenuti della hero.
+- Comparsa progressiva delle sezioni durante lo scroll.
+- Hover leggero sulle schede prodotto e sui pulsanti.
+- Movimento lento degli elementi decorativi della hero.
+- Menu mobile con apertura/chiusura gestita da JavaScript.
+- Rispetto dell'impostazione di sistema "riduci movimento".
+
+PRIMA DELLA PUBBLICAZIONE
+- Sostituisci le grafiche segnaposto dei sacchi con foto reali.
+- Verifica prezzi, descrizioni e condizioni di spedizione.
+- Aggiungi i dati dell'attività e le informazioni legali richieste.
+- "Il Nostro Fieno" è un nome provvisorio.
+
+PUBBLICAZIONE GRATUITA
+Puoi caricare la cartella su Netlify Drop: https://app.netlify.com/drop
