@@ -53,6 +53,12 @@ document.addEventListener("DOMContentLoaded", () => {
   mobile.addEventListener?.("change", () => showSlide(active));
   showSlide(0);
 
+  // Header compatto quando si scorre la pagina.
+  const header = document.querySelector(".site-header");
+  const updateHeader = () => header?.classList.toggle("is-scrolled", window.scrollY > 12);
+  updateHeader();
+  window.addEventListener("scroll", updateHeader, { passive: true });
+
   // Comparsa progressiva durante lo scroll; fallback per browser meno recenti.
   const revealItems = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
