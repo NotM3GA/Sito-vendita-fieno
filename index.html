@@ -3,115 +3,223 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f2e8">
-  <meta name="description" content="Fieno 100% naturale, essiccato al sole e selezionato a mano. Spedizione in tutta Italia e consegna a mano gratuita in zona Treviso.">
-  <title>Il Nostro Fieno — Naturale, con cura</title>
+  <meta name="theme-color" content="#f5f4ec">
+  <meta name="description" content="Fienù: fieno 100% naturale, essiccato al sole e selezionato a mano. Formati da 1, 5 e 10 kg. Spedizione in tutta Italia e consegna a mano gratuita in zona Treviso.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fienù — Il buono della natura">
+  <meta property="og:description" content="Fieno 100% naturale, essiccato al sole e selezionato a mano. Scopri i formati e ordina su WhatsApp.">
+  <title>Fienù — Fieno naturale, scelto con cura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="announcement">🌿 Fieno 100% naturale · Consegna a mano gratuita in zona Treviso</div>
-  <header>
-    <nav class="nav">
-      <a class="brand" href="#inizio" aria-label="Il Nostro Fieno, homepage">
-        <span class="brand-mark">🌿</span><span class="brand-name">Il Nostro Fieno</span>
+  <div class="topbar"><span class="topbar-dot"></span> Fieno 100% naturale <span class="topbar-separator">·</span> Consegna a mano gratuita in zona Treviso</div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigazione principale">
+      <a class="brand" href="#inizio" aria-label="Fienù, torna all'inizio">
+        <span class="brand-symbol" aria-hidden="true">f</span>
+        <span class="brand-word">fienù<span class="brand-period">.</span></span>
       </a>
-      <button class="menu-button" type="button" aria-label="Apri menu" aria-expanded="false">☰</button>
-      <div class="nav-links">
-        <a href="#prodotti">I prodotti</a><a href="#qualita">La qualità</a><a href="#consegna">Consegna</a>
+      <button class="menu-toggle" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#fieno">Il fieno</a>
+        <a href="#formati">Formati e prezzi</a>
+        <a href="#consegna">Consegna</a>
+        <a href="#faq">Domande</a>
       </div>
-      <a class="nav-cta" href="https://wa.me/393458580669?text=Ciao%21%20Vorrei%20informazioni%20sul%20vostro%20fieno." target="_blank" rel="noopener">Ordina su WhatsApp ↗</a>
+      <a class="nav-order" href="https://wa.me/393458580669?text=Ciao%21%20Vorrei%20informazioni%20sul%20fieno%20Fien%C3%B9." target="_blank" rel="noopener noreferrer">Ordina su WhatsApp <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
   <main>
     <section class="hero" id="inizio">
-      <div class="hero-content">
-        <div class="eyebrow">Semplice, naturale, selezionato con cura</div>
-        <h1>Il buono della<br>natura, ogni giorno.</h1>
-        <p>Il nostro fieno è 100% naturale, essiccato al sole e selezionato a mano. Scegli il formato più adatto a te.</p>
-        <a class="button light" href="#prodotti">Scopri i formati <span>↓</span></a>
-        <div class="hero-note">Spedizione in tutta Italia · Consegna gratuita in zona Treviso</div>
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content container">
+        <p class="eyebrow hero-eyebrow"><span></span> Semplice, naturale, scelto con cura</p>
+        <h1>Un piccolo gesto<br>di <em>natura</em>, ogni giorno.</h1>
+        <p class="hero-description">Fieno 100% naturale, essiccato al sole e selezionato a mano. Scegli il formato più adatto alle tue esigenze.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#formati">Scopri i formati <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="https://wa.me/393458580669?text=Ciao%21%20Vorrei%20avere%20qualche%20informazione%20su%20Fien%C3%B9." target="_blank" rel="noopener noreferrer">Parliamone su WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-footnote"><span>✳</span> Spedizione in tutta Italia · Ritiro gratuito in zona Treviso</div>
+      </div>
+      <div class="hero-side-note" aria-hidden="true">NATURALE, SENZA COMPLICAZIONI</div>
+    </section>
+
+    <section class="promise-strip" aria-label="Caratteristiche del fieno">
+      <div class="container promise-grid">
+        <div class="promise"><span class="promise-icon">☼</span><div><strong>Essiccato al sole</strong><small>Con cura e semplicità</small></div></div>
+        <div class="promise"><span class="promise-icon">✳</span><div><strong>100% naturale</strong><small>La natura, senza fronzoli</small></div></div>
+        <div class="promise"><span class="promise-icon">⌁</span><div><strong>Selezionato a mano</strong><small>Attenzione in ogni sacco</small></div></div>
       </div>
     </section>
 
-    <div class="trust-row reveal">
-      <div class="trust-item"><span>☀️</span>Essiccato al sole</div>
-      <div class="trust-item"><span>🌱</span>100% naturale</div>
-      <div class="trust-item"><span>🤲</span>Selezionato a mano</div>
-    </div>
-
-    <section class="products" id="prodotti">
-      <div class="section-inner">
-        <div class="section-heading reveal">
-          <div class="kicker">Scegli la tua scorta</div>
-          <h2>Il nostro fieno</h2>
-          <p>Tre formati, la stessa cura. Scegli quello più comodo e contattaci per ordinare.</p>
+    <section class="intro section-pad" id="fieno">
+      <div class="container intro-grid">
+        <div class="intro-copy reveal">
+          <p class="eyebrow">Il nostro modo di fare</p>
+          <h2>Le cose buone<br>partono <em>dalla natura.</em></h2>
         </div>
-        <div class="product-grid">
-          <article class="product-card reveal">
-            <div class="product-visual"><div class="bag"><div class="bag-leaf">🌿</div><div class="bag-title">Il Nostro<br>Fieno</div><div class="bag-sub">100% naturale</div><div class="bag-weight">1 KG</div></div></div>
-            <div class="product-info">
-              <h3>Pacco Prova</h3><p>Il formato ideale per provare il nostro fieno.</p>
-              <div class="price">4,90 € <small>/ 1 kg</small></div>
-              <a class="button" href="https://wa.me/393458580669?text=Ciao%21%20Vorrei%20ordinare%20il%20Pacco%20Prova%20da%201%20kg%20a%204%2C90%20%E2%82%AC." target="_blank" rel="noopener">Ordina questo formato ↗</a>
-            </div>
-          </article>
-          <article class="product-card reveal">
-            <div class="product-visual"><div class="bag"><div class="bag-leaf">🌿</div><div class="bag-title">Il Nostro<br>Fieno</div><div class="bag-sub">100% naturale</div><div class="bag-weight">5 KG</div></div></div>
-            <div class="product-info">
-              <h3>Formato Scorta</h3><p>Una scorta pratica per non rimanere senza.</p>
-              <div class="price">18,90 € <small>/ 5 kg</small></div>
-              <a class="button" href="https://wa.me/393458580669?text=Ciao%21%20Vorrei%20ordinare%20il%20Formato%20Scorta%20da%205%20kg%20a%2018%2C90%20%E2%82%AC." target="_blank" rel="noopener">Ordina questo formato ↗</a>
-            </div>
-          </article>
-          <article class="product-card reveal">
-            <div class="product-visual"><div class="bag"><div class="bag-leaf">🌿</div><div class="bag-title">Il Nostro<br>Fieno</div><div class="bag-sub">100% naturale</div><div class="bag-weight">10 KG</div></div></div>
-            <div class="product-info">
-              <h3>Maxi Scorta</h3><p>Il formato conveniente per chi ne usa di più.</p>
-              <div class="price">32,90 € <small>/ 10 kg</small></div>
-              <a class="button" href="https://wa.me/393458580669?text=Ciao%21%20Vorrei%20ordinare%20la%20Maxi%20Scorta%20da%2010%20kg%20a%2032%2C90%20%E2%82%AC." target="_blank" rel="noopener">Ordina questo formato ↗</a>
-            </div>
-          </article>
+        <div class="intro-text reveal">
+          <p>Crediamo nelle cose semplici, fatte con attenzione. Per questo il nostro fieno è 100% naturale, essiccato al sole e selezionato a mano.</p>
+          <p>Una scelta genuina, in formati diversi: dal pacco da provare alla scorta per chi ne utilizza di più.</p>
+          <a class="inline-link" href="#formati">Trova il tuo formato <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
 
-    <section class="story" id="qualita">
-      <div class="section-inner story-grid">
-        <div class="story-art reveal"><span>La natura,<br>senza complicazioni.</span></div>
-        <div class="story-copy reveal">
-          <div class="kicker">La nostra filosofia</div>
-          <h2>La qualità parte dalle cose semplici.</h2>
-          <p>Crediamo nel valore delle cose fatte con cura. Per questo il nostro fieno è 100% naturale, essiccato al sole e selezionato a mano.</p>
-          <div class="qualities">
-            <div class="quality"><span class="check">✓</span> 100% naturale</div>
-            <div class="quality"><span class="check">✓</span> Essiccato al sole</div>
-            <div class="quality"><span class="check">✓</span> Selezionato a mano</div>
+    <section class="gallery-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><p class="eyebrow">Uno sguardo più da vicino</p><h2>La natura, <em>in ogni dettaglio.</em></h2></div>
+          <p class="section-note">Alcune immagini del nostro fieno e dei nostri prodotti.</p>
+        </div>
+        <div class="gallery reveal" aria-roledescription="carosello" aria-label="Galleria fotografica Fienù">
+          <div class="gallery-track" id="gallery-track">
+            <div class="gallery-slide is-active" role="group" aria-label="Immagine 1 di 4">
+              <div class="photo-placeholder"><span class="placeholder-icon">✳</span><strong>Il fieno Fienù</strong><small>Inserisci qui la tua prima fotografia</small><code>images/fienu-01.jpg</code></div>
+            </div>
+            <div class="gallery-slide" role="group" aria-label="Immagine 2 di 4">
+              <div class="photo-placeholder placeholder-warm"><span class="placeholder-icon">☼</span><strong>La raccolta</strong><small>Inserisci qui una foto della raccolta</small><code>images/fienu-02.jpg</code></div>
+            </div>
+            <div class="gallery-slide" role="group" aria-label="Immagine 3 di 4">
+              <div class="photo-placeholder placeholder-dark"><span class="placeholder-icon">⌁</span><strong>La cura dei dettagli</strong><small>Inserisci qui una foto ravvicinata</small><code>images/fienu-03.jpg</code></div>
+            </div>
+            <div class="gallery-slide" role="group" aria-label="Immagine 4 di 4">
+              <div class="photo-placeholder placeholder-soft"><span class="placeholder-icon">❋</span><strong>I nostri formati</strong><small>Inserisci qui una foto dei sacchi</small><code>images/fienu-04.jpg</code></div>
+            </div>
+          </div>
+          <div class="gallery-controls">
+            <div class="gallery-dots" id="gallery-dots" aria-label="Seleziona immagine">
+              <button class="gallery-dot is-active" type="button" aria-label="Vai all'immagine 1" aria-current="true"></button>
+              <button class="gallery-dot" type="button" aria-label="Vai all'immagine 2"></button>
+              <button class="gallery-dot" type="button" aria-label="Vai all'immagine 3"></button>
+              <button class="gallery-dot" type="button" aria-label="Vai all'immagine 4"></button>
+            </div>
+            <div class="gallery-arrows">
+              <button class="gallery-arrow" id="gallery-prev" type="button" aria-label="Immagine precedente">←</button>
+              <button class="gallery-arrow" id="gallery-next" type="button" aria-label="Immagine successiva">→</button>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="delivery" id="consegna">
-      <div class="section-inner reveal">
-        <div class="kicker">Dritto a casa tua</div>
-        <h2>La tua scorta, dove vuoi.</h2>
-        <p>Spediamo in tutta Italia. Se sei in zona Treviso, puoi anche ritirare il tuo ordine con consegna a mano gratuita.</p>
-        <div class="delivery-points"><span>📦 Spedizione in tutta Italia</span><span>📍 Consegna gratuita in zona Treviso</span></div>
-        <a class="button light" href="https://wa.me/393458580669?text=Ciao%21%20Vorrei%20sapere%20come%20funziona%20la%20consegna%20del%20fieno." target="_blank" rel="noopener">Chiedi informazioni su WhatsApp ↗</a>
+    <section class="products-section section-pad" id="formati">
+      <div class="container">
+        <div class="section-head products-head reveal">
+          <div><p class="eyebrow">Scegli la tua scorta</p><h2>Tre formati.<br><em>La stessa cura.</em></h2></div>
+          <p class="section-note">Dal pacco prova alla maxi scorta: scegli quello più comodo per te e scrivici per ordinare.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card reveal">
+            <div class="product-photo product-photo-one">
+              <span class="product-weight">01 KG</span>
+              <div class="mini-photo-placeholder"><span>✳</span><small>Foto prodotto<br>da inserire</small></div>
+            </div>
+            <div class="product-details">
+              <p class="product-label">Per iniziare</p>
+              <h3>Pacco Prova</h3>
+              <p class="product-description">Il formato da 1 kg, ideale per conoscere Fienù.</p>
+              <div class="product-price">4,90 <span>€</span><small> / 1 kg</small></div>
+              <a class="button button-outline" href="https://wa.me/393458580669?text=Ciao%21%20Vorrei%20ordinare%20il%20Pacco%20Prova%20Fien%C3%B9%20da%201%20kg%20a%204%2C90%20%E2%82%AC." target="_blank" rel="noopener noreferrer">Scegli questo formato <span>↗</span></a>
+            </div>
+          </article>
+          <article class="product-card reveal">
+            <div class="product-photo product-photo-two">
+              <span class="product-weight">05 KG</span>
+              <div class="mini-photo-placeholder"><span>✳</span><small>Foto prodotto<br>da inserire</small></div>
+            </div>
+            <div class="product-details">
+              <p class="product-label">La tua scorta</p>
+              <h3>Formato Scorta</h3>
+              <p class="product-description">Cinque chili di fieno, per una scorta più comoda.</p>
+              <div class="product-price">20,90 <span>€</span><small> / 5 kg</small></div>
+              <a class="button button-outline" href="https://wa.me/393458580669?text=Ciao%21%20Vorrei%20ordinare%20il%20Formato%20Scorta%20Fien%C3%B9%20da%205%20kg%20a%2020%2C90%20%E2%82%AC." target="_blank" rel="noopener noreferrer">Scegli questo formato <span>↗</span></a>
+            </div>
+          </article>
+          <article class="product-card product-card-featured reveal">
+            <div class="value-tag">Miglior prezzo al kg</div>
+            <div class="product-photo product-photo-three">
+              <span class="product-weight">10 KG</span>
+              <div class="mini-photo-placeholder"><span>✳</span><small>Foto prodotto<br>da inserire</small></div>
+            </div>
+            <div class="product-details">
+              <p class="product-label">Per fare scorta</p>
+              <h3>Maxi Scorta</h3>
+              <p class="product-description">Dieci chili per chi preferisce una scorta più grande.</p>
+              <div class="product-price">40,90 <span>€</span><small> / 10 kg</small></div>
+              <a class="button" href="https://wa.me/393458580669?text=Ciao%21%20Vorrei%20ordinare%20la%20Maxi%20Scorta%20Fien%C3%B9%20da%2010%20kg%20a%2040%2C90%20%E2%82%AC." target="_blank" rel="noopener noreferrer">Scegli questo formato <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="price-note">Prezzi riferiti al prodotto. Costi e tempi di spedizione vengono comunicati al momento dell'ordine.</p>
+      </div>
+    </section>
+
+    <section class="quality-section section-pad">
+      <div class="container quality-grid">
+        <div class="quality-art reveal">
+          <div class="quality-art-inner"><span>F</span><small>FIENÙ · NATURALE</small></div>
+          <div class="quality-caption">La semplicità<br>è una scelta.</div>
+        </div>
+        <div class="quality-copy reveal">
+          <p class="eyebrow">La qualità, senza promesse esagerate</p>
+          <h2>Solo quello che conta.<br><em>Fatto con cura.</em></h2>
+          <p>Non servono tante parole: il nostro fieno è 100% naturale, essiccato al sole e selezionato a mano. È questo il modo in cui scegliamo di presentarci.</p>
+          <ul class="check-list">
+            <li><span>✓</span> 100% naturale</li>
+            <li><span>✓</span> Essiccato al sole</li>
+            <li><span>✓</span> Selezionato a mano</li>
+          </ul>
+          <a class="inline-link" href="https://wa.me/393458580669?text=Ciao%21%20Vorrei%20sapere%20qualcosa%20in%20pi%C3%B9%20sul%20vostro%20fieno." target="_blank" rel="noopener noreferrer">Hai una domanda? Scrivici <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="delivery-section section-pad" id="consegna">
+      <div class="container delivery-inner reveal">
+        <p class="eyebrow">Da noi a te</p>
+        <h2>La tua scorta,<br><em>dove vuoi.</em></h2>
+        <p class="delivery-intro">Spediamo in tutta Italia. Se ti trovi in zona Treviso, puoi scegliere la consegna a mano gratuita.</p>
+        <div class="delivery-options">
+          <div><span class="delivery-icon">↗</span><strong>In tutta Italia</strong><small>Contattaci per conoscere costi e tempi di spedizione.</small></div>
+          <div><span class="delivery-icon">⌖</span><strong>Zona Treviso</strong><small>Consegna a mano gratuita, da concordare su WhatsApp.</small></div>
+        </div>
+        <a class="button button-light" href="https://wa.me/393458580669?text=Ciao%21%20Vorrei%20informazioni%20su%20spedizione%20e%20consegna%20del%20fieno." target="_blank" rel="noopener noreferrer">Organizza la consegna <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="faq-section section-pad" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-heading reveal"><p class="eyebrow">Prima di ordinare</p><h2>Qualche<br><em>domanda?</em></h2><p>Se non trovi quello che cerchi, siamo a disposizione su WhatsApp.</p><a class="inline-link" href="https://wa.me/393458580669?text=Ciao%21%20Ho%20una%20domanda%20su%20Fien%C3%B9." target="_blank" rel="noopener noreferrer">Scrivici direttamente <span>→</span></a></div>
+        <div class="faq-list reveal">
+          <details><summary>Quali formati sono disponibili?<span>+</span></summary><p>Puoi scegliere tra il Pacco Prova da 1 kg, il Formato Scorta da 5 kg e la Maxi Scorta da 10 kg.</p></details>
+          <details><summary>Effettuate spedizioni in tutta Italia?<span>+</span></summary><p>Sì, spediamo in tutta Italia. Contattaci per conoscere i costi e i tempi in base alla destinazione.</p></details>
+          <details><summary>È possibile ritirare a mano?<span>+</span></summary><p>Sì, in zona Treviso è disponibile la consegna a mano gratuita, da concordare prima dell'ordine.</p></details>
+          <details><summary>Come posso ordinare?<span>+</span></summary><p>Scrivici su WhatsApp indicando il formato che desideri e la tua zona. Ti risponderemo per confermare disponibilità e modalità di consegna.</p></details>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="footer-inner">
-      <a class="brand" href="#inizio"><span class="brand-mark">🌿</span><span class="brand-name">Il Nostro Fieno</span></a>
-      <small>© <span id="year"></span> Il Nostro Fieno · Tutti i diritti riservati</small>
-      <small>Ordini e informazioni: <a href="https://wa.me/393458580669" target="_blank" rel="noopener">345 858 0669</a></small>
+  <footer class="footer">
+    <div class="container footer-main">
+      <div><a class="brand footer-brand" href="#inizio"><span class="brand-symbol">f</span><span class="brand-word">fienù<span class="brand-period">.</span></span></a><p>Il buono della natura, ogni giorno.</p></div>
+      <div class="footer-contact"><strong>Parliamone</strong><a href="https://wa.me/393458580669" target="_blank" rel="noopener noreferrer">WhatsApp · 345 858 0669 ↗</a><a href="#formati">Scopri i formati</a></div>
+      <div class="footer-delivery"><strong>Consegna</strong><span>Spedizione in tutta Italia</span><span>Consegna a mano gratuita in zona Treviso</span></div>
     </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Fienù. Tutti i diritti riservati.</span><a href="#inizio">Torna all'inizio ↑</a></div>
   </footer>
-  <a class="wa-float" href="https://wa.me/393458580669?text=Ciao%21%20Vorrei%20informazioni%20sul%20vostro%20fieno." target="_blank" rel="noopener" aria-label="Contattaci su WhatsApp">☏</a>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+
+  <a class="whatsapp-float" href="https://wa.me/393458580669?text=Ciao%21%20Vorrei%20informazioni%20su%20Fien%C3%B9." target="_blank" rel="noopener noreferrer" aria-label="Contatta Fienù su WhatsApp"><span>✆</span></a>
   <script src="script.js"></script>
 </body>
 </html>
