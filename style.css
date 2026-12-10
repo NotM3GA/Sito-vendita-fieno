@@ -600,3 +600,8 @@ h2 em{color:var(--green)}
  .quality-art-inner span{font-size:90px}
  .quality-caption{left:18px;bottom:18px;font-size:14px}
 }
+
+
+/* Illustrazione botanica nella sezione qualità */
+.quality-art-inner .quality-sprout{width:88px;height:98px;display:block;color:var(--forest);overflow:visible}
+.quality-art-inner{gap:10px}
