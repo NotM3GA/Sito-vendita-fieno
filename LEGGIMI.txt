@@ -1,31 +1,41 @@
-IL NOSTRO FIENO — sito modificabile
+FIENÙ — sito modificabile
 
 STRUTTURA
-- index.html: contenuti e struttura delle sezioni.
-- style.css: colori, dimensioni, layout e animazioni.
-- script.js: menu mobile, comparsa allo scroll e piccole interazioni.
+- index.html: contenuti, prodotti, prezzi, link WhatsApp e sezioni del sito.
+- style.css: colori, tipografia, layout responsive e animazioni.
+- script.js: menu mobile, carosello fotografico e comparsa allo scroll.
+- images/: cartella da creare per inserire le fotografie reali.
 
-COME MODIFICARLO
-1. Estrai la cartella dallo ZIP.
-2. Apri la cartella con Visual Studio Code (File > Apri cartella).
-3. Modifica i file e salva.
-4. Apri index.html nel browser per vedere il risultato.
-   Consigliato: estensione Live Server di Visual Studio Code per aggiornare
-   automaticamente la pagina mentre lavori.
+PREZZI ATTUALI
+- Pacco Prova: 1 kg — 4,90 €
+- Formato Scorta: 5 kg — 20,90 €
+- Maxi Scorta: 10 kg — 40,90 €
 
-ANIMAZIONI
-- Entrata iniziale delicata dei contenuti della hero.
-- Comparsa progressiva delle sezioni durante lo scroll.
-- Hover leggero sulle schede prodotto e sui pulsanti.
-- Movimento lento degli elementi decorativi della hero.
-- Menu mobile con apertura/chiusura gestita da JavaScript.
-- Rispetto dell'impostazione di sistema "riduci movimento".
+CONTATTI E CONSEGNA
+- WhatsApp: 345 858 0669
+- Spedizione in tutta Italia; costi e tempi da comunicare al cliente prima della conferma.
+- Consegna a mano gratuita in zona Treviso, da concordare.
 
-PRIMA DELLA PUBBLICAZIONE
-- Sostituisci le grafiche segnaposto dei sacchi con foto reali.
-- Verifica prezzi, descrizioni e condizioni di spedizione.
-- Aggiungi i dati dell'attività e le informazioni legali richieste.
-- "Il Nostro Fieno" è un nome provvisorio.
+COME MODIFICARE
+1. Apri il repository con Visual Studio Code.
+2. Modifica index.html per testi, prezzi e collegamenti.
+3. Modifica style.css per colori, spaziature e grafica.
+4. Modifica script.js per menu, carosello e interazioni.
+5. Salva e fai commit/push su GitHub: il provider di hosting collegato al repository potrà pubblicare gli aggiornamenti.
 
-PUBBLICAZIONE GRATUITA
-Puoi caricare la cartella su Netlify Drop: https://app.netlify.com/drop
+COME INSERIRE LE FOTO
+1. Crea una cartella chiamata images nella stessa cartella di index.html.
+2. Per la copertina aggiungi: images/fienu-hero.jpg
+3. Per la galleria aggiungi:
+   - images/fienu-01.jpg
+   - images/fienu-02.jpg
+   - images/fienu-03.jpg
+   - images/fienu-04.jpg
+4. Per le foto dei tre prodotti, sostituisci i segnaposto nelle sezioni product-photo di index.html/style.css con i percorsi delle immagini reali.
+5. Preferisci immagini WebP o JPG ottimizzate, luminose e nitide; mantieni proporzioni simili tra le foto del carosello.
+
+NOTE IMPORTANTI
+- Le quattro immagini della galleria sono attualmente segnaposto grafici, non fotografie reali.
+- La foto hero è prevista in images/fienu-hero.jpg; se manca, viene mostrato lo sfondo verde di riserva.
+- Il sito non gestisce pagamenti online: gli ordini vengono concordati su WhatsApp.
+- Prima della pubblicazione commerciale, verifica dati dell'attività, informazioni fiscali e condizioni di vendita/spedizione applicabili.
