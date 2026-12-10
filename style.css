@@ -241,3 +241,12 @@ h2{margin-bottom:0;font:500 clamp(38px,5vw,58px)/1.12 var(--serif);letter-spacin
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* Fotografie reali Fienù */
+.hero-image{background-image:linear-gradient(90deg,rgba(24,44,31,.72),rgba(24,44,31,.38) 55%,rgba(24,44,31,.08)),url("images/WhatsApp%20Image%202026-12-10%20at%2020.32.14%20(1).jpeg"),linear-gradient(120deg,#687e5e,#a9b18a 55%,#5a704f);background-position:center 48%;background-size:cover}
+.gallery-photo{display:block;width:100%;height:100%;min-height:260px;aspect-ratio:1.12/1;object-fit:cover;border-radius:2px}
+.product-photo-image{display:block;width:100%;height:100%;min-height:245px;object-fit:cover;object-position:center}
+.product-photo-one .product-photo-image{object-position:center 55%}
+.product-photo-two .product-photo-image{object-position:center 52%}
+.product-photo-three .product-photo-image{object-position:center 48%}
+@media(max-width:700px){.gallery-photo{min-height:300px;aspect-ratio:1.2/1}.product-photo-image{min-height:230px}}
