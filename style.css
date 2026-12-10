@@ -564,3 +564,39 @@ h2 em{color:var(--green)}
  .whatsapp-float{animation:none!important}
  .site-header,.nav,.gallery-photo,.product-card,.product-photo-image,.button,.how-step{transition:none!important}
 }
+
+
+/* Correzioni carosello e sezione qualità */
+.gallery{max-width:900px;margin-inline:auto}
+.gallery-track{display:block;position:relative;overflow:hidden;border-radius:32px}
+.gallery-slide{display:none!important;width:100%;min-width:0;overflow:hidden;border-radius:32px;background:#eef0e7}
+.gallery-slide.is-active{display:block!important}
+.gallery-photo{display:block;width:100%;height:auto;min-height:0;max-height:590px;aspect-ratio:16/10;object-fit:cover;border-radius:inherit}
+.gallery-slide:nth-child(even){transform:none}
+.gallery-controls{max-width:900px;margin:20px auto 0;align-items:center}
+.gallery-arrows{gap:10px}
+.gallery-arrow{width:50px;height:50px;border-radius:50%;font-size:20px;background:#fffefa;border:1px solid #dfe5da}
+.gallery-arrow:hover{background:var(--forest);color:#fff;transform:translateY(-2px)}
+.gallery-dot{width:8px;height:8px}
+.gallery-dot.is-active{width:27px}
+.quality-art{min-height:500px;background:radial-gradient(ellipse at 70% 22%,#e9eee2 0%,#d1ddc6 44%,#b4c6a7 100%)}
+.quality-art:before{width:430px;height:430px;border-color:rgba(37,69,54,.12);box-shadow:0 0 0 28px rgba(255,255,255,.09),0 0 0 58px rgba(255,255,255,.06)}
+.quality-art:after{width:300px;height:300px;border-color:rgba(37,69,54,.16)}
+.quality-art-inner{width:210px;height:250px;gap:15px;border:1px solid rgba(37,69,54,.12);border-radius:34px 34px 34px 9px;background:rgba(255,254,250,.84);backdrop-filter:blur(8px);transform:rotate(-3deg);box-shadow:0 28px 60px rgba(40,54,34,.14)}
+.quality-art-inner span{font:italic 112px var(--serif);letter-spacing:-9px}
+.quality-art-inner small{font-size:8px;letter-spacing:.2em}
+.quality-caption{left:30px;bottom:28px;padding:13px 18px;border-radius:99px;background:rgba(255,254,250,.68);backdrop-filter:blur(10px);color:var(--forest);font-size:16px}
+.quality-copy h2{max-width:540px}
+.quality-copy>p:not(.eyebrow){font-size:14px;line-height:2}
+@media(max-width:700px){
+ .gallery{width:100%}
+ .gallery-track{border-radius:25px}
+ .gallery-slide{border-radius:25px}
+ .gallery-photo{aspect-ratio:1/1;max-height:none}
+ .gallery-controls{margin-top:17px}
+ .gallery-arrow{width:46px;height:46px}
+ .quality-art{min-height:350px}
+ .quality-art-inner{width:165px;height:200px;border-radius:27px 27px 27px 7px}
+ .quality-art-inner span{font-size:90px}
+ .quality-caption{left:18px;bottom:18px;font-size:14px}
+}
