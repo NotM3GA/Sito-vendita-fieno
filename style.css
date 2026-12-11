@@ -605,3 +605,24 @@ h2 em{color:var(--green)}
 /* Illustrazione botanica nella sezione qualità */
 .quality-art-inner .quality-sprout{width:88px;height:98px;display:block;color:var(--forest);overflow:visible}
 .quality-art-inner{gap:10px}
+
+
+/* Fienù — galleria editoriale: tutte le foto visibili, senza carosello */
+.editorial-gallery{display:grid;grid-template-columns:1.28fr 1fr 1fr;grid-template-rows: minmax(190px, 250px) minmax(190px, 250px);gap:18px;max-width:none;margin:0 auto}
+.editorial-gallery .gallery-card{position:relative;display:flex!important;flex-direction:column;min-width:0;min-height:0;margin:0;overflow:hidden;border-radius:26px;background:#eef0e7;box-shadow:0 12px 34px rgba(37,69,54,.07);transform:none!important}
+.editorial-gallery .gallery-card-featured{grid-row:1 / span 2;grid-column:1;}
+.editorial-gallery .gallery-card img{display:block;width:100%;height:100%;min-height:0;flex:1;object-fit:cover;transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.editorial-gallery .gallery-card:hover img{transform:scale(1.035)}
+.editorial-gallery .gallery-card figcaption{display:flex;align-items:center;gap:10px;padding:14px 17px;background:#fffefa;color:var(--forest);font-size:12px;font-weight:600;letter-spacing:-.01em}
+.editorial-gallery .gallery-card figcaption span{color:#8b9b80;font-size:10px;letter-spacing:.12em;font-weight:700}
+.editorial-gallery .gallery-card-featured figcaption{padding:17px 20px;font-size:14px}
+@media(max-width:900px){.editorial-gallery{grid-template-columns:1.2fr 1fr;grid-template-rows:repeat(2,minmax(210px,1fr));gap:14px}.editorial-gallery .gallery-card-featured{grid-row:1 / span 2}.editorial-gallery .gallery-card:not(.gallery-card-featured){min-height:0}}
+@media(max-width:700px){
+ .editorial-gallery{display:flex;gap:13px;width:100%;overflow-x:auto;overflow-y:hidden;padding:0 0 10px;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .editorial-gallery::-webkit-scrollbar{display:none}
+ .editorial-gallery .gallery-card,.editorial-gallery .gallery-card-featured{display:flex!important;flex:0 0 82%;height:330px;grid-row:auto;grid-column:auto;border-radius:23px;scroll-snap-align:start}
+ .editorial-gallery .gallery-card img{height:0;min-height:0;flex:1;object-fit:cover}
+ .editorial-gallery .gallery-card figcaption{padding:13px 15px;font-size:11px}
+ .editorial-gallery .gallery-card-featured figcaption{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.editorial-gallery .gallery-card img{transition:none}}
